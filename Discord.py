@@ -17,8 +17,8 @@ class Discord:
         self.client = discord.Client(intents=intents)
         self.ai_service = ai_service
         self.target_user_id = "263066454004465665"
-        self.target_guild_id = os.getenv('DISCORD_GUILD_ID')  # Add this to your .env
-        self.target_channel_id = os.getenv('DISCORD_CHANNEL_ID')  # Add this to your .env
+        self.target_guild_id = os.getenv('DISCORD_GUILD_ID')
+        self.target_channel_id = os.getenv('DISCORD_CHANNEL_ID')
 
         # For autonomous messaging
         self.last_autonomous_message = datetime.now()

@@ -1,7 +1,6 @@
 import asyncio
 from OpenAI import OpenAI
 from Discord import Discord
-from datetime import datetime, timedelta
 
 def main():
     ai_service = OpenAI()

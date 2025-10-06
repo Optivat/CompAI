@@ -35,8 +35,6 @@ class OpenAI:
 
         return info
 
-    # ... (rest of your existing methods remain the same)
-
     def parse_reminder_request(self, prompt):
         """
         Parse reminder requests like 'remind me to [task] in [amount] [unit]'
@@ -94,7 +92,7 @@ class OpenAI:
                 self.memory.store_reminder(reminder_data)
 
                 # Generate AI's response about setting the reminder
-                return f"...fine, I'll remind you about {command['task']} in {command['amount']} {command['unit']}. Don't blame me if I'm sleeping when it's time..."
+                return f"I'll remind you about {command['task']} in {command['amount']} {command['unit']}."
 
             elif command['type'] == 'immediate':
                 # Generate immediate message about the topic
